@@ -1,6 +1,6 @@
 # Checker$Z releases
 
-Official releases of **Checker$Z** by Shattered Vales Studio: the game for Windows, macOS, and Linux, and its official packs. This repository holds releases only. It contains no source code.
+Official releases of **Checker$Z** by Shattered Vales Studio Inc.: the game for Windows, macOS, and Linux, and its official packs. This repository holds releases only. It contains no source code.
 
 ## What is here
 
